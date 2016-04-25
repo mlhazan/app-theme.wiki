@@ -6,5 +6,6 @@ Netbeans Theme:
 
 Simple and elegant theme as Atom.
 
-![atom-netbeans-theme](http://imgur.com/a/wpJ3q)
+![atom-netbeans-theme](http://i.imgur.com/TPlUQFb.png)
+
 
