@@ -1,8 +1,6 @@
-app-theme
-
 Netbeans Theme:
 
-**1. Atom-Netbeans-Theme **
+1. Atom-Netbeans-Theme
 
 Simple and elegant theme as Atom.
 
